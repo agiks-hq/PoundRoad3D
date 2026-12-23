@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "kit": "1.3.1",
+ "site": "pound-road-3d",
+ "build": "828281abb5cfee71",
+ "created": "2026-12-23T13:51:10.419Z",
+ "partners": {
+  "37b5ebba022f5c2776b8b943094e83f4f8a0bdc79ca56f2966aab9f4dc705ef1": {
+   "salt": "INZfqOS1IhdQvDx315u2FA==",
+   "iter": 600000,
+   "epk": "wJIGVXDfSfaqtNcs9Bux1NEXeZ1dZuGeMYmhc0n9yAM=",
+   "iv": "JBM2V/ym0dD3emhi",
+   "ct": "TzmQAxF5gFqpmrgQGrnNmdjyI6sgVCdRmChQP+0YSageFykjiSqTvoDnhs8QhwDwWrwQm3bN1vU9Cg0JMUaH5KS+Z8n4Id3U6S7cDJ8WBnAk6tJ8uWILo90GNZNwXQdLUZ5dJl0b2sPpSe3CBh55uew="
+  }
+ }
+}
